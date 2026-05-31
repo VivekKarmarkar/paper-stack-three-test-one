@@ -1,0 +1,70 @@
+\documentclass[11pt, a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{xcolor}
+\usepackage{microtype}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage{hyperref}
+
+\definecolor{codeblue}{HTML}{213a87}
+\definecolor{accentred}{HTML}{bf1f1f}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=codeblue,
+    urlcolor=accentred,
+    citecolor=codeblue,
+}
+
+\titleformat{\section}{\Large\bfseries\color{codeblue}}{\thesection}{1em}{}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\textcolor{codeblue}{\itshape Bibliography — User-Curated Stack}}
+\fancyhead[R]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+\title{\textcolor{codeblue}{\textbf{Bibliography}}\\[4pt]\large User-Curated Paper Stack}
+\author{Claude Opus 4.6}
+\date{\today}
+
+\begin{document}
+\maketitle
+\thispagestyle{fancy}
+
+\begin{thebibliography}{9}
+
+\bibitem{mei2017mbt}
+Yue Mei, Sicheng Wang, Xin Shen, Stephen Rabke, and Sevan Goenezen.
+\newblock \textit{Mechanics Based Tomography: A Preliminary Feasibility Study}.
+\newblock Sensors, 2017.
+\newblock Texas A\&M University.
+\newblock DOI: \href{https://doi.org/10.3390/s17051075}{10.3390/s17051075}.
+
+\bibitem{konofagou2004palpation}
+Elisa E. Konofagou and T.P. Harrigan.
+\newblock \textit{Palpation Tomography --- A New Technique for Modulus Estimation in Elastography}.
+\newblock IEEE Ultrasonics Symposium, 2003 (published 2004).
+\newblock Columbia University; Exponent (United States).
+\newblock DOI: \href{https://doi.org/10.1109/ultsym.2003.1293486}{10.1109/ultsym.2003.1293486}.
+
+\bibitem{feng2022vvt}
+Berthy T. Feng, Alexander C. Ogren, Chiara Daraio, and Katherine L. Bouman.
+\newblock \textit{Visual Vibration Tomography: Estimating Interior Material Properties from Monocular Video}.
+\newblock IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2022.
+\newblock California Institute of Technology.
+\newblock DOI: \href{https://doi.org/10.1109/cvpr52688.2022.01575}{10.1109/cvpr52688.2022.01575}.
+
+\bibitem{wu2024jaxsso}
+Gaoyuan Wu.
+\newblock \textit{JAX-SSO: Differentiable Finite Element Analysis Solver for Structural Optimization and Seamless Integration with Neural Networks}.
+\newblock arXiv preprint, 2024.
+\newblock DOI: \href{https://doi.org/10.48550/arxiv.2407.20026}{10.48550/arxiv.2407.20026}.
+
+\end{thebibliography}
+
+\end{document}
